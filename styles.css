@@ -27,3 +27,15 @@
 .to-top{color:var(--gold-light)}
 .footer-bottom{border-top-color:#c5a15b55}
 @media(max-width:650px){.nav-button{border-bottom:2px solid var(--gold)}}
+
+/* Fotografia de lubrificantes e manutenção no destaque principal */
+.hero-art{height:390px;transform:none}
+.hero-photo{position:relative;width:min(100%,470px);height:350px;overflow:hidden;border:1px solid #c5a15b;border-radius:5px;box-shadow:0 25px 65px #00152d66;background:#102e4b}
+.hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.photo-shade{position:absolute;inset:35% 0 0;background:linear-gradient(0deg,#061f3eeb 0%,transparent 100%)}
+.photo-caption{position:absolute;left:24px;right:24px;bottom:23px;display:flex;flex-direction:column;gap:8px;color:#fff}
+.photo-caption span{font-size:9px;font-weight:800;letter-spacing:2px;color:#e4cf9d}
+.photo-caption b{font:700 21px Manrope;letter-spacing:-.4px}
+.hero-photo:after{content:"";position:absolute;inset:9px;border:1px solid #ffffff35;pointer-events:none;border-radius:2px}
+@media(max-width:850px){.hero-art{transform:none}.hero-photo{height:320px}}
+@media(max-width:650px){.hero-art{height:280px;margin-top:32px;transform:none}.hero-photo{height:260px;width:100%}.photo-caption{left:20px;bottom:19px}.photo-caption b{font-size:18px}.floating-tag{bottom:-9px;left:4px}}
