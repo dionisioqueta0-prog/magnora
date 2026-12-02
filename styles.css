@@ -39,3 +39,16 @@
 .hero-photo:after{content:"";position:absolute;inset:9px;border:1px solid #ffffff35;pointer-events:none;border-radius:2px}
 @media(max-width:850px){.hero-art{transform:none}.hero-photo{height:320px}}
 @media(max-width:650px){.hero-art{height:280px;margin-top:32px;transform:none}.hero-photo{height:260px;width:100%}.photo-caption{left:20px;bottom:19px}.photo-caption b{font-size:18px}.floating-tag{bottom:-9px;left:4px}}
+
+
+/* Imagem em fundo integral no destaque principal */
+.hero-bg{
+  background-image:
+    linear-gradient(90deg,rgba(4,28,55,.96) 0%,rgba(5,39,75,.86) 42%,rgba(5,39,75,.48) 100%),
+    linear-gradient(0deg,rgba(4,28,55,.38),rgba(4,28,55,.12)),
+    url("https://images.unsplash.com/photo-1762604462421-fff920b0c418?auto=format&fit=crop&fm=jpg&q=85&w=1800");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+.hero-art{display:none}
