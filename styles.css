@@ -52,3 +52,8 @@
   background-repeat:no-repeat;
 }
 .hero-art{display:none}
+
+
+/* Assinatura institucional da secção Sobre */
+.intro-signature{margin:20px 0 0;color:#9b7837;font:700 12px "DM Sans";letter-spacing:1.4px;text-transform:uppercase}
+.intro-body>p:not(.lead){font-size:13px;line-height:1.9;color:var(--muted)}
