@@ -155,3 +155,40 @@ a.product-item:hover{padding-left:12px;background:#ffffff0a}
 .intro-photo figcaption span{font-size:8px;font-weight:800;letter-spacing:2px;color:#e6c98e}
 .intro-photo figcaption b{font:700 15px/1.4 Manrope;max-width:330px}
 @media(max-width:650px){.intro-photo{margin-top:25px;aspect-ratio:1.35;min-height:220px}.intro-photo img{min-height:220px}.intro-photo figcaption{left:17px;bottom:16px}}
+
+
+/* Cores alternadas nos quadros da identidade MAGNORA */
+.identity-grid{gap:18px}
+.identity-card{border:1px solid #e2eaf3;border-top:4px solid var(--blue);box-shadow:0 12px 28px #082e5b0c;transition:transform .2s ease,box-shadow .2s ease}
+.identity-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px #082e5b18}
+.identity-grid .identity-card:nth-child(1){background:linear-gradient(145deg,#082e5b 0%,#0b477f 100%);border-color:#0b477f;border-top-color:var(--gold)}
+.identity-grid .identity-card:nth-child(2){background:linear-gradient(145deg,#edf4fb 0%,#e2edf8 100%);border-color:#d7e4f1;border-top-color:#3979b8}
+.identity-grid .identity-card:nth-child(3){background:linear-gradient(145deg,#fbf7ed 0%,#f4ecd9 100%);border-color:#eadfc5;border-top-color:var(--gold)}
+.identity-grid .identity-card:nth-child(1) .identity-index{color:#e8cf9d}
+.identity-grid .identity-card:nth-child(2) .identity-index{color:#28649b}
+.identity-grid .identity-card:nth-child(3) .identity-index{color:#94702f}
+.identity-grid .identity-card:nth-child(1) .identity-symbol{border-color:#c5a15b;color:#f0d99f;background:#ffffff0a}
+.identity-grid .identity-card:nth-child(2) .identity-symbol{border-color:#b7cde2;color:#14518a;background:#ffffff80}
+.identity-grid .identity-card:nth-child(3) .identity-symbol{border-color:#d8c69e;color:#94702f;background:#fff9}
+.identity-grid .identity-card:nth-child(1) h3{color:#fff}
+.identity-grid .identity-card:nth-child(1) p{color:#d2e0ef}
+.identity-grid .identity-card:nth-child(2) h3,.identity-grid .identity-card:nth-child(3) h3{color:#082e5b}
+.identity-grid .identity-card:nth-child(2) p,.identity-grid .identity-card:nth-child(3) p{color:#596b7d}
+.identity-grid .identity-card:nth-child(3) ul{color:#596b7d}
+.principles-row{gap:12px;border:0;margin-top:26px}
+.principles-row>div{position:relative;overflow:hidden;border:1px solid #e3eaf1;border-top:3px solid #0b477f;background:#f3f7fb;padding:21px 18px;box-shadow:0 7px 18px #082e5b08}
+.principles-row>div:nth-child(2){background:#082e5b;border-color:#082e5b;border-top-color:var(--gold)}
+.principles-row>div:nth-child(3){background:#f8f3e8;border-color:#eadfc5;border-top-color:var(--gold)}
+.principles-row>div:nth-child(4){background:#eaf1f8;border-color:#d7e4f1;border-top-color:#3979b8}
+.principles-row>div:first-child{padding-left:18px}
+.principles-row>div:last-child{border-right:1px solid #d7e4f1}
+.principles-row b{color:#3979b8}
+.principles-row>div:nth-child(2) b,.principles-row>div:nth-child(2) span{color:#f0d99f}
+.principles-row>div:nth-child(2) small{color:#d2e0ef}
+.principles-row>div:nth-child(3) b{color:#94702f}
+.principles-row>div:nth-child(3) span{color:#082e5b}
+.principles-row>div:nth-child(3) small{color:#687585}
+.principles-row>div:nth-child(4) b{color:#28649b}
+.principles-row>div:nth-child(4) span{color:#082e5b}
+.principles-row>div:nth-child(4) small{color:#596b7d}
+@media(max-width:850px){.principles-row{gap:10px}.principles-row>div{border:1px solid #e3eaf1;border-top:3px solid #0b477f}.principles-row>div:nth-child(2){border-color:#082e5b;border-top-color:var(--gold)}.principles-row>div:nth-child(3){border-color:#eadfc5;border-top-color:var(--gold)}.principles-row>div:nth-child(4){border-color:#d7e4f1;border-top-color:#3979b8}}
