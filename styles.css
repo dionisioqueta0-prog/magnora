@@ -391,3 +391,78 @@ body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}
 .service-showcase p{font-size:12px;line-height:1.85;color:#718398}
 @media(max-width:800px){.detail-hero-grid{grid-template-columns:1fr;gap:35px;padding-top:55px;padding-bottom:55px}.detail-image{height:300px}.premium-product-grid,.materials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.premium-product-grid,.materials-grid,.service-showcase{grid-template-columns:1fr}.premium-product-card>img,.material-card>img{height:225px}.premium-product-body p,.material-card-body p{min-height:0}.service-showcase{margin:35px 0}.detail-back{display:block;margin:18px 0 0}.detail-image{height:245px}}
+
+
+/* HOME MAGNORA — acabamento institucional inspirado em referências do sector */
+body{background:#fff;color:#17324d}
+.topbar-inner{height:34px}
+.site-header{height:90px;background:rgba(255,255,255,.98)}
+.nav>a:not(.nav-button){font-size:12px;letter-spacing:.1px}
+.nav>a:not(.nav-button):hover{color:#a78343}
+.hero{min-height:0}
+.hero-bg{background-position:center 52%;filter:saturate(.88)}
+.hero-layout{min-height:650px;padding-top:88px;padding-bottom:92px;grid-template-columns:minmax(0,1fr) .85fr}
+.hero-copy{max-width:660px}
+.hero h1{max-width:660px;font-size:clamp(50px,6vw,78px);line-height:1.04;letter-spacing:-3.8px}
+.hero h1 em{color:#e0c58e}
+.hero-copy>p{max-width:570px;font-size:15px;line-height:1.95;color:#d9e3ed}
+.hero-proof{font-size:12px}
+.hero-strip{background:#031a32}
+.strip-inner{height:68px;font-size:9px;letter-spacing:2.4px}
+.section{padding:118px 0}
+.intro-layout{grid-template-columns:.9fr 1.1fr;gap:100px}
+.intro h2,.section-head h2,.product-intro h2,.contact-copy h2{letter-spacing:-2.7px}
+.intro-photo{aspect-ratio:1.25;margin-top:38px}
+.intro-body{padding-top:30px}
+.intro-body .lead{font-size:22px;line-height:1.55}
+.intro-body p:not(.lead){font-size:13px;line-height:2.05}
+.identity-section{background:#f3f6f8}
+.identity-section .section-head{margin-bottom:52px}
+.identity-card,.identity-grid .identity-card:nth-child(n){min-height:320px;padding:36px 32px;border:1px solid #e0e7ed;border-top:3px solid #092e53;box-shadow:0 12px 30px #082e5b0b}
+.identity-grid .identity-card:nth-child(2){border-top-color:#547fa3}
+.identity-grid .identity-card:nth-child(3){border-top-color:#bd9957}
+.identity-card h3{font-size:21px}
+.identity-card p,.identity-card ul{font-size:12px;line-height:2}
+.principles-row{margin-top:38px;background:#fff;border:1px solid #e0e7ed}
+.business-section{background:#fff}
+.business-section .section-head{margin-bottom:50px}
+.business-grid{gap:24px}
+.business-card{position:relative;border:1px solid #e0e7ed;border-bottom:3px solid #bd9957;box-shadow:0 12px 34px #082e5b0b}
+.business-card img{height:250px;filter:saturate(.9);transition:transform .55s,filter .35s}
+.business-card:hover img{filter:saturate(1.05);transform:scale(1.045)}
+.business-number{margin:23px 24px 10px;font-size:9px}
+.business-card h3{margin:0 24px 18px;font-size:19px;line-height:1.45;min-height:58px}
+.business-link{margin:0 24px 22px;padding-top:16px;color:#092e53;font-size:10px;letter-spacing:.2px}
+.product-section{background:linear-gradient(115deg,#041d38 0%,#082f56 65%,#0b416f 100%)}
+.product-layout{gap:110px}
+.product-intro h2{font-size:clamp(42px,4.5vw,58px)}
+.product-items{border-top:1px solid #ffffff35}
+.product-item{padding:27px 8px}
+.product-item h3{font-size:18px}
+.product-item p{font-size:12px}
+.cta-section{background:#f2f5f7}
+.cta-inner{padding-top:76px;padding-bottom:76px}
+.contact-layout{gap:100px}
+.quote-form{border-top:3px solid #bd9957;box-shadow:0 18px 48px #092e500e}
+.footer{background:#031a32}
+@media(max-width:950px){
+ .hero-layout{min-height:590px;grid-template-columns:1fr}
+ .hero-copy{max-width:700px}
+ .intro-layout{gap:55px}
+ .product-layout,.contact-layout{gap:55px}
+}
+@media(max-width:650px){
+ .site-header{height:72px}
+ .hero-layout{min-height:0;padding-top:72px;padding-bottom:58px}
+ .hero h1{font-size:clamp(42px,11vw,52px);letter-spacing:-2.5px}
+ .hero-copy>p{font-size:13px}
+ .section{padding:76px 0}
+ .intro-layout{gap:25px}
+ .intro-body{padding-top:0}
+ .intro-body .lead{font-size:18px}
+ .identity-card,.identity-grid .identity-card:nth-child(n){min-height:0;padding:27px 23px}
+ .business-card img{height:225px}
+ .business-card h3{min-height:0;font-size:18px}
+ .product-layout{gap:38px}
+ .contact-layout{gap:35px}
+}
