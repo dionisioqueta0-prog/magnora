@@ -15,3 +15,7 @@ O projecto foi preparado para GitHub Pages. Em **Settings → Pages**, seleccion
 - Configurar o destino real do formulário de cotação.
 - Adicionar o logótipo oficial e imagens aprovadas dos produtos.
 - Configurar domínio personalizado apenas depois de validar o endereço GitHub Pages.
+
+
+## Materiais de construção e metálicos
+A página `produtos-automoveis.html` apresenta agora o catálogo de materiais metálicos: varões de aço, chapas de aço carbono, chapas caneladas, tubos redondos e quadrados, perfis e outros materiais. Os pedidos são feitos por cotação através da secção de contactos.
