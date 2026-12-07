@@ -197,3 +197,11 @@ a.product-item:hover{padding-left:12px;background:#ffffff0a}
 .principles-row>div:nth-child(n) small{font-size:10px;line-height:1.7;color:#718092}
 @media(max-width:850px){.identity-grid{grid-template-columns:1fr 1fr}.identity-feature{grid-column:span 2}.principles-row{grid-template-columns:1fr 1fr}.principles-row>div:nth-child(2){border-right:0}.principles-row>div:nth-child(3),.principles-row>div:nth-child(4){border-top-width:2px}}
 @media(max-width:650px){.identity-grid{grid-template-columns:1fr}.identity-feature{grid-column:auto}.identity-card{min-height:0;padding:25px}.principles-row{grid-template-columns:1fr 1fr}.principles-row>div{padding:16px 12px}.principles-row>div:first-child{padding-left:12px}.principles-row>div:nth-child(odd){border-right:1px solid #e5ebf1}.principles-row>div:nth-child(even){border-right:0}.principles-row>div:nth-child(3),.principles-row>div:nth-child(4){border-top-width:2px}}
+
+
+/* Melhorar a leitura visual da fotografia MAMBA na secção Sobre */
+.intro-photo img{
+  filter:contrast(1.09) saturate(1.06) brightness(1.025);
+  image-rendering:-webkit-optimize-contrast;
+  backface-visibility:hidden;
+}
