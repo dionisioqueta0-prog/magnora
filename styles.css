@@ -120,3 +120,28 @@ a.product-item:hover{padding-left:12px;background:#ffffff0a}
 .materials-note span{font-size:12px;line-height:1.8;color:#5b6470}
 @media(max-width:850px){.materials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.materials-grid{grid-template-columns:1fr}.material-card>img{height:220px}.materials-intro{margin-top:-10px}.material-card-body{padding:20px}}
+
+
+/* Identidade institucional: missão, visão, valores e compromissos */
+.identity-section{background:#fff}
+.identity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.identity-card{position:relative;min-width:0;padding:30px 27px 28px;background:#f6f8fb;border:1px solid #e4ebf2;border-top:3px solid var(--gold);min-height:310px}
+.identity-feature{background:#082e5b;color:#fff;border-color:#082e5b;border-top-color:var(--gold)}
+.identity-index{font-size:8px;font-weight:800;letter-spacing:1.5px;color:var(--gold-deep)}
+.identity-feature .identity-index{color:var(--gold-light)}
+.identity-symbol{display:grid;place-items:center;width:43px;height:43px;margin:24px 0 18px;border:1px solid #d8c69e;color:var(--gold-deep);font:800 20px Manrope}
+.identity-feature .identity-symbol{border-color:#c5a15b;color:var(--gold-light)}
+.identity-card h3{font:700 19px Manrope;color:var(--navy);margin:0 0 12px}
+.identity-feature h3{color:#fff}
+.identity-card p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
+.identity-feature p{color:#c5d7e9}
+.identity-card ul{padding-left:17px;margin:0;color:var(--muted);font-size:12px;line-height:2}
+.principles-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid #e5ebf1;border-bottom:1px solid #e5ebf1}
+.principles-row>div{display:flex;flex-direction:column;gap:7px;padding:22px 20px;border-right:1px solid #e5ebf1}
+.principles-row>div:first-child{padding-left:0}
+.principles-row>div:last-child{border-right:0}
+.principles-row b{font-size:9px;letter-spacing:1px;color:var(--gold-deep)}
+.principles-row span{font:700 15px Manrope;color:var(--navy)}
+.principles-row small{font-size:10px;line-height:1.7;color:var(--muted)}
+@media(max-width:850px){.identity-grid{grid-template-columns:1fr 1fr}.identity-feature{grid-column:span 2}.principles-row{grid-template-columns:1fr 1fr}.principles-row>div:nth-child(2){border-right:0}.principles-row>div:nth-child(3){border-top:1px solid #e5ebf1}.principles-row>div:nth-child(4){border-top:1px solid #e5ebf1}}
+@media(max-width:650px){.identity-grid{grid-template-columns:1fr}.identity-feature{grid-column:auto}.identity-card{min-height:0;padding:25px}.principles-row{grid-template-columns:1fr 1fr}.principles-row>div{padding:17px 12px}.principles-row>div:first-child{padding-left:12px}.principles-row>div:nth-child(odd){border-right:1px solid #e5ebf1}.principles-row>div:nth-child(even){border-right:0}.principles-row>div:nth-child(3),.principles-row>div:nth-child(4){border-top:1px solid #e5ebf1}}
