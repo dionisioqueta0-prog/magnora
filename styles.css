@@ -608,3 +608,18 @@ body{font-family:"DM Sans",sans-serif;color:#233b52}
  .principles-row{grid-template-columns:1fr 1fr;margin-top:10px}
  .principles-row>div,.principles-row>div:nth-child(n){padding:11px 12px}
 }
+
+
+/* Lubrificantes: imagens completas, proporcionais e sem cortes */
+.premium-product-card>img{
+  display:block;
+  width:100%;
+  height:220px;
+  padding:12px;
+  object-fit:contain;
+  object-position:center;
+  background:#f7f9fb;
+}
+@media(max-width:560px){
+  .premium-product-card>img{height:210px;padding:10px}
+}
