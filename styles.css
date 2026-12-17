@@ -641,3 +641,27 @@ body{font-family:"DM Sans",sans-serif;color:#233b52}
 /* Hero da página de lubrificantes: imagem preenche todo o quadro */
 .detail-image{background:#f5f7f9;display:block;overflow:hidden}
 .detail-image img{width:100%;height:100%;display:block;object-fit:cover!important;object-position:center;padding:0}
+
+
+/* Imagens em todas as células: preencher o quadro sem margens internas */
+.intro-photo img,
+.detail-image img,
+.business-card img,
+.premium-product-card>img,
+.material-card>img,
+.service-showcase img,
+.stock-gallery-item img,
+.hero-photo img{
+  width:100%;
+  height:100%;
+  display:block;
+  padding:0 !important;
+  object-fit:cover !important;
+  object-position:center;
+}
+.premium-product-card>img{height:220px}
+.stock-gallery-item img{height:300px}
+@media(max-width:640px){
+  .premium-product-card>img{height:210px}
+  .stock-gallery-item img{height:250px}
+}
