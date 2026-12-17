@@ -643,7 +643,8 @@ body{font-family:"DM Sans",sans-serif;color:#233b52}
 .detail-image img{width:100%;height:100%;display:block;object-fit:cover!important;object-position:center;padding:0}
 
 
-/* Imagens em todas as células: preencher o quadro sem margens internas */
+/* IMAGENS COMPLETAS E TEXTO MAIS DISCRETO NAS CÉLULAS
+   contain preserva a fotografia inteira e evita cortes. */
 .intro-photo img,
 .detail-image img,
 .business-card img,
@@ -652,16 +653,39 @@ body{font-family:"DM Sans",sans-serif;color:#233b52}
 .service-showcase img,
 .stock-gallery-item img,
 .hero-photo img{
-  width:100%;
-  height:100%;
   display:block;
-  padding:0 !important;
-  object-fit:cover !important;
+  width:100%;
+  object-fit:contain !important;
   object-position:center;
+  padding:10px !important;
+  background:#f4f6f8;
 }
-.premium-product-card>img{height:220px}
-.stock-gallery-item img{height:300px}
+.intro-photo img{height:100%;padding:0 !important;background:#f4f6f8}
+.detail-image img{height:100%;padding:12px !important}
+.business-card img{height:220px;padding:12px !important}
+.premium-product-card>img{height:220px;padding:12px !important}
+.material-card>img{height:225px;padding:12px !important}
+.service-showcase img{height:235px;padding:12px !important}
+.stock-gallery-item img{height:300px;padding:12px !important}
+.hero-photo img{height:100%;padding:12px !important}
+
+.business-card h3{font-size:15px;line-height:1.4;margin:0 18px 13px}
+.business-number{margin:16px 18px 7px;font-size:8px}
+.business-link{margin-right:18px;margin-left:18px;font-size:9px}
+.premium-product-body{padding:18px}
+.premium-product-body>span,.material-card-body>span{font-size:8px;letter-spacing:1.1px}
+.premium-product-body h3,.material-card-body h3{font-size:16px;line-height:1.35;margin:9px 0}
+.premium-product-body p,.material-card-body p{font-size:11px;line-height:1.65}
+.material-card-body{padding:18px}
+.service-showcase article>div{padding:18px}
+.service-showcase h3{font-size:17px;margin:8px 0}
+.service-showcase p{font-size:11px;line-height:1.7}
+.stock-gallery-item figcaption{padding:10px 13px 12px;font-size:12px;line-height:1.45}
 @media(max-width:640px){
-  .premium-product-card>img{height:210px}
-  .stock-gallery-item img{height:250px}
+  .business-card img{height:210px}
+  .premium-product-card>img{height:205px}
+  .material-card>img{height:205px}
+  .service-showcase img{height:210px}
+  .stock-gallery-item img{height:240px}
+  .detail-image img{padding:8px !important}
 }
